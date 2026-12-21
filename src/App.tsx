@@ -1,10 +1,13 @@
-import Navigation from "@/components/navigation/Navigation";
-import Hero from "@/components/hero/Hero";
-import About from "@/components/about/About";
-import Experience from "@/components/experience/Experience";
-import Projects from "@/components/projects/Projects";
-import Recommendations from "@/components/recommendations/Recommendations";
-import Explore from "@/components/explore/Explore";
+import { lazy } from "react";
+const Navigation = lazy(() => import("@/components/navigation/Navigation"));
+const Hero = lazy(() => import("@/components/hero/Hero"));
+const About = lazy(() => import("@/components/about/About"));
+const Experience = lazy(() => import("@/components/experience/Experience"));
+const Projects = lazy(() => import("@/components/projects/Projects"));
+const Recommendations = lazy(
+  () => import("@/components/recommendations/Recommendations"),
+);
+const Explore = lazy(() => import("@/components/explore/Explore"));
 import { useRef } from "react";
 import { useScrollSpy } from "./hooks/useScrollSpy";
 
@@ -36,7 +39,7 @@ function App() {
       <Experience ref={experienceRef} />
       <Projects ref={projectsRef} />
       <Recommendations ref={recommendationsRef} />
-      <Explore ref={exploreRef } />
+      <Explore ref={exploreRef} />
     </>
   );
 }
