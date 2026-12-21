@@ -1,4 +1,4 @@
-import marioImage from "/images/me/mario.jpg";
+import marioImage from "/images/me/mario.webp";
 import Contact from "@/components/about/Contact";
 import {
   FaMapMarkerAlt,
