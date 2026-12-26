@@ -35,7 +35,7 @@ const Hero = forwardRef<HTMLElement, React.HTMLAttributes<HTMLElement>>(
               className="fade-up text-lg font-medium uppercase tracking-[0.22em] text-[#a5d8f3] md:text-xl"
               style={{ animationDelay: "0.7s" }}
             >
-              Frontend Developer
+              Fullstack Developer
             </p>
             <div
               className="fade-up mt-3 flex items-center gap-3"
