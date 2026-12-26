@@ -141,6 +141,31 @@ export const MY_SKILLS = [
   { icon: SiVitest, text: "Vitest" },
 ];
 
+const sky = "border-sky-300/30 bg-sky-300/10 text-sky-300";
+const emerald = "border-emerald-300/30 bg-emerald-300/10 text-emerald-300";
+
+export const TECH_COLORS: Record<string, string> = {
+  React: sky,
+  "React 19": sky,
+  Tailwind: "border-cyan-300/30 bg-cyan-300/10 text-cyan-300",
+  TypeScript: "border-blue-300/30 bg-blue-300/10 text-blue-300",
+  JavaScript: "border-yellow-300/30 bg-yellow-300/10 text-yellow-300",
+  "Vue 2": emerald,
+  "Vue 3": emerald,
+  Vue: emerald,
+  "Nuxt 2": "border-teal-300/30 bg-teal-300/10 text-teal-300",
+  "Node-js": "border-lime-300/30 bg-lime-300/10 text-lime-300",
+  "Next-js": "border-slate-100/40 bg-slate-100/10 text-slate-100",
+  Vitest: "border-amber-300/30 bg-amber-300/10 text-amber-300",
+  Storybook: "border-pink-300/30 bg-pink-300/10 text-pink-300",
+  Sass: "border-rose-300/30 bg-rose-300/10 text-rose-300",
+  HTML: "border-orange-300/30 bg-orange-300/10 text-orange-300",
+  CSS: "border-violet-300/30 bg-violet-300/10 text-violet-300",
+};
+
+export const DEFAULT_TECH_COLOR =
+  "border-slate-300/30 bg-slate-300/10 text-slate-300";
+
 export const RECOMMENDATIONS: RecommendationType[] = [
   {
     fullName: "Dejan Bogićević",
@@ -176,6 +201,17 @@ export const EXPERIENCES: ExperienceType[] = [
     companyName: "Red Black Tree",
     destination: "Belgrade Serbia",
     job: "Frontend Developer",
+    technologies: [
+      "React 19",
+      "TypeScript",
+      "Vitest",
+      "Tailwind",
+      "Storybook",
+      "Vue 2",
+      "Nuxt 2",
+      "JavaScript",
+      "Sass",
+    ],
     startDate: "Aug 2025",
     endDate: "Present",
     about:
@@ -197,6 +233,15 @@ export const EXPERIENCES: ExperienceType[] = [
     companyName: "Emasys",
     destination: "Zagreb Croatia",
     job: "Frontend Developer",
+    technologies: [
+      "React",
+      "TypeScript",
+      "Tailwind",
+      "Vue 3",
+      "JavaScript",
+      "Node-js",
+      "Next-js",
+    ],
     startDate: "Aug 2023",
     endDate: "Aug 2025",
     about:
@@ -215,6 +260,7 @@ export const EXPERIENCES: ExperienceType[] = [
     companyName: "Devcor",
     destination: "Podgorica Montenegro",
     job: "Frontend Developer",
+    technologies: ["HTML", "CSS", "JavaScript", "TypeScript", "React", "Vue"],
     startDate: "Oct 2022",
     endDate: "Jun 2023",
     about:

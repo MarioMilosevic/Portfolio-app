@@ -1,4 +1,3 @@
-import Subtitle from "@/components/others/Subtitle";
 import Section from "@/components/others/Section";
 import CompanyExperience from "@/components/experience/CompanyExperience";
 import { EXPERIENCES } from "@/lib/constants";
@@ -9,11 +8,17 @@ const Experience = forwardRef<HTMLElement, React.HTMLAttributes<HTMLElement>>(
   (_, ref) => {
     useIntersecting(ref as RefObject<HTMLDivElement>);
     return (
-      <Section id="experience" ref={ref} className="invisible">
-        <Subtitle>Experience</Subtitle>
-        {EXPERIENCES.map((exp) => (
-          <CompanyExperience key={exp.companyName} exp={exp} />
-        ))}
+      <Section
+        id="experience"
+        ref={ref}
+        className="invisible"
+        title="Experience"
+      >
+        <div className="flex flex-col gap-8">
+          {EXPERIENCES.map((exp) => (
+            <CompanyExperience key={exp.companyName} exp={exp} />
+          ))}
+        </div>
       </Section>
     );
   },

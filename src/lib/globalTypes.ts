@@ -29,9 +29,10 @@ export type RecommendationType = {
 export type ExperienceType = {
   companyName: string;
   destination: string;
+  technologies: string[];
   about: string;
   job: string;
   startDate: string;
   endDate: string;
-  accomplishments:string[]
+  accomplishments: string[];
 };

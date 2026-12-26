@@ -1,51 +1,51 @@
-import { ExperienceType } from "@/lib/globalTypes";
-import { FaMapMarkerAlt } from "react-icons/fa";
+import { DEFAULT_TECH_COLOR, EXPERIENCES, TECH_COLORS } from "@/lib/constants";
+import { cn } from "@/lib/utils";
 
 type CompanyExperienceProps = {
-  exp: ExperienceType;
+  exp: (typeof EXPERIENCES)[number];
 };
 
 const CompanyExperience = ({ exp }: CompanyExperienceProps) => {
-  const {
-    companyName,
-    startDate,
-    endDate,
-    job,
-    destination,
-    about,
-    accomplishments,
-  } = exp;
   return (
-    <div className="mb-12 flex flex-col gap-6 md:pl-12 md:border-l-4">
-      <div className="flex justify-between items-center">
-        <div className="flex flex-col gap-1">
-          <h2 className="uppercase font-semibold text-slate-50">
-            {companyName}
-          </h2>
-          <p className="md:text-base text-sm">
-            {startDate} - {endDate}
-          </p>
-        </div>
-        <div className="flex flex-col gap-1 items-end">
-          <h2 className="text-slate-500 uppercase">{job}</h2>
-          <div className="flex items-center gap-1">
-            <FaMapMarkerAlt />
-            <p className="md:text-base text-sm">
-              {destination}
-            </p>
-          </div>
-        </div>
-      </div>
-      <p>{about}</p>
-      <ul className="list list-disc list-inside">
-        <p className="text-lg font-semibold mb-2">Key accomplishments</p>
-        {accomplishments.map((acc, index) => (
-          <li key={index} className="text-sm">
-            {acc}
+    <article className="flex flex-col gap-6 rounded-3xl border border-white/10 bg-[#172036] p-5 md:p-10">
+      <header>
+        <h3 className="text-2xl font-bold text-slate-50">{exp.companyName}</h3>
+        <p className="mt-2 font-semibold text-sky-300">{exp.job}</p>
+        <p className="mt-1 text-sm">
+          {exp.destination} ·{" "}
+          <span className="text-amber-300">
+            {exp.startDate} - {exp.endDate}
+          </span>
+        </p>
+      </header>
+
+      <ul aria-label="Technologies" className="flex flex-wrap gap-2">
+        {exp.technologies.map((tech) => (
+          <li
+            key={tech}
+            className={cn(
+              "rounded-full border px-3 py-1 text-xs font-semibold",
+              TECH_COLORS[tech] ?? DEFAULT_TECH_COLOR,
+            )}
+          >
+            {tech}
           </li>
         ))}
       </ul>
-    </div>
+
+      <p className="text-sm leading-relaxed md:text-base">{exp.about}</p>
+
+      <div>
+        <h4 className="mb-3 text-lg font-bold text-teal-300">
+          Key accomplishments
+        </h4>
+        <ul className="list-disc space-y-2 pl-8 text-sm leading-relaxed marker:text-teal-300 md:pl-11">
+          {exp.accomplishments.map((item) => (
+            <li key={item}>{item}</li>
+          ))}
+        </ul>
+      </div>
+    </article>
   );
 };
 
