@@ -51,6 +51,22 @@ export const NAVIGATION_LINKS = [
 
 export const PERSONAL_PROJECTS: ProjectType[] = [
   {
+    mainIcon: FaChair,
+    createdAt: "May 2024",
+    title: "X shoppers dream - e-commerce furniture store",
+    description:
+      "Modern responsive e-commerce furniture store featuring a dymanic landing page, with smooth scroll effects. Integrated a product slider and implemented client-side filtering and sorting to improve UX. State managed using Redux Toolkit. Made responsive with TailwindCSS.",
+    imagePath: "/images/projects/x-shoppers-dream.webp",
+    projectIcons: [
+      { icon: FaReact, text: "React" },
+      { icon: SiRedux, text: "Redux Toolkit" },
+      { icon: SiTypescript, text: "TypeScript" },
+      { icon: SiTailwindcss, text: "Tailwind CSS" },
+    ],
+    code: "https://github.com/MarioMilosevic/x-shoppers-dream-e-commerce",
+    liveDemo: "https://x-shoppers-dream-e-commerce.vercel.app/",
+  },
+  {
     mainIcon: FaGamepad,
     createdAt: "April 2025",
     title: "GameVerse - game store for some of my favorite video games",
@@ -66,22 +82,6 @@ export const PERSONAL_PROJECTS: ProjectType[] = [
     ],
     code: "https://github.com/MarioMilosevic/GameVerse",
     liveDemo: "https://game-verse-sigma.vercel.app/",
-  },
-  {
-    mainIcon: FaChair,
-    createdAt: "May 2024",
-    title: "X shoppers dream - e-commerce furniture store",
-    description:
-      "Modern responsive e-commerce furniture store featuring a dymanic landing page, with smooth scroll effects. Integrated a product slider and implemented client-side filtering and sorting to improve UX. State managed using Redux Toolkit. Made responsive with Tailwind CSS.",
-    imagePath: "/images/projects/x-shoppers-dream.webp",
-    projectIcons: [
-      { icon: FaReact, text: "React" },
-      { icon: SiRedux, text: "Redux Toolkit" },
-      { icon: SiTypescript, text: "TypeScript" },
-      { icon: SiTailwindcss, text: "TailwindCSS" },
-    ],
-    code: "https://github.com/MarioMilosevic/x-shoppers-dream-e-commerce",
-    liveDemo: "https://x-shoppers-dream-e-commerce.vercel.app/",
   },
   {
     mainIcon: BiSolidMoviePlay,
@@ -145,9 +145,13 @@ const sky = "border-sky-300/30 bg-sky-300/10 text-sky-300";
 const emerald = "border-emerald-300/30 bg-emerald-300/10 text-emerald-300";
 
 export const TECH_COLORS: Record<string, string> = {
+  TailwindCSS: "border-cyan-300/30 bg-cyan-300/10 text-cyan-300",
+  "Redux Toolkit": "border-purple-300/30 bg-purple-300/10 text-purple-300",
+  Express: "border-slate-300/30 bg-slate-300/10 text-slate-300",
+  PostgreSQL: "border-indigo-300/30 bg-indigo-300/10 text-indigo-300",
+  Firebase: "border-orange-300/30 bg-orange-300/10 text-orange-300",
   React: sky,
   "React 19": sky,
-  Tailwind: "border-cyan-300/30 bg-cyan-300/10 text-cyan-300",
   TypeScript: "border-blue-300/30 bg-blue-300/10 text-blue-300",
   JavaScript: "border-yellow-300/30 bg-yellow-300/10 text-yellow-300",
   "Vue 2": emerald,
@@ -205,7 +209,7 @@ export const EXPERIENCES: ExperienceType[] = [
       "React 19",
       "TypeScript",
       "Vitest",
-      "Tailwind",
+      "TailwindCSS",
       "Storybook",
       "Vue 2",
       "Nuxt 2",
@@ -236,7 +240,7 @@ export const EXPERIENCES: ExperienceType[] = [
     technologies: [
       "React",
       "TypeScript",
-      "Tailwind",
+      "TailwindCSS",
       "Vue 3",
       "JavaScript",
       "Node-js",
