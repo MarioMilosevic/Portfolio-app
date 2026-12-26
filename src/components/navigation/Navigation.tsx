@@ -3,6 +3,7 @@ import AnimatedHamburgerButton from "@/components/navigation/AnimatedHamburgerBu
 import { NAVIGATION_LINKS } from "@/lib/constants";
 import { scrollToSection } from "@/lib/utils";
 import { useState } from "react";
+import clsx from "clsx";
 
 type NavigationProps = {
   activeLink: number;
@@ -21,21 +22,26 @@ const Navigation = ({ activeLink, setActiveLink }: NavigationProps) => {
   };
 
   return (
-    <nav className="navbar bg-neutral text-primary-content flex fixed z-30 top-0 left-0">
+    <nav
+      aria-label="Main"
+      className="fixed left-0 top-0 z-30 flex w-full flex-col items-center px-3 py-3 max-md:bg-slate-900"
+    >
       <AnimatedHamburgerButton
         open={navigationOpen}
         navigationHandler={() => setNavigationOpen((prev) => !prev)}
-        className="block md:hidden absolute right-4 bottom-1/2 translate-y-1/2 cursor-pointer"
+        className="block self-end md:hidden relative cursor-pointer"
       />
       <ul
-        className={`absolute origin-top md:origin-center bg-neutral w-full md:w-auto ${
-          navigationOpen ? "scale-y-100" : "md:scale-y-100 scale-y-0"
-        } transition-all duration-300 top-16 md:top-0 flex flex-col md:flex-row left-0 pl-2 pb-12 gap-1 md:gap-0 md:pb-0 md:pl-0 md:bottom-1/2 md:translate-y-1/2 md:left-1/2 md:-translate-x-1/2`}
+        className={clsx(
+          "flex w-full flex-col gap-1 md:w-auto md:flex-row md:rounded-full md:border md:border-white/10 md:bg-slate-900/70 md:p-1.5 md:shadow-xl md:backdrop-blur-lg",
+          "max-md:absolute max-md:left-0 max-md:top-full max-md:origin-top max-md:bg-slate-900 max-md:p-3 max-md:transition-all max-md:duration-300",
+          !navigationOpen && "max-md:invisible max-md:scale-y-0",
+        )}
       >
         {NAVIGATION_LINKS.map((link, index) => (
           <NavigationButton
-            key={index}
-            isActive={activeLink === index ? true : false}
+            key={link}
+            isActive={activeLink === index}
             onNavigationClick={() => navigationButtonHandler(index, link)}
           >
             {link}
