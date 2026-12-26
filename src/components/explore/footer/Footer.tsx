@@ -1,94 +1,76 @@
 import { scrollToSection } from "@/lib/utils";
 import resume from "../../../../resume/MarioMilosevicUpdatedCV.pdf";
 
+const SECTIONS = [
+  ["Home", "home"],
+  ["About", "about"],
+  ["Experience", "experience"],
+  ["Freetime projects", "projects"],
+  ["Explore", "explore"],
+];
+
+const CONTACT = [
+  ["Email me", "mailto:mariomilosevic887@gmail.com"],
+  ["LinkedIn", "https://www.linkedin.com/in/mario-milosevic/"],
+  ["GitHub", "https://github.com/MarioMilosevic"],
+  ["Resume", resume],
+];
+
+const EXPLORE = [
+  ["GameVerse", "https://game-verse-sigma.vercel.app/"],
+  ["X-shoppers", "https://x-shoppers-dream-e-commerce.vercel.app/"],
+];
+
+const linkClass = "cursor-pointer py-1 text-left hover:text-sky-300";
+const titleClass =
+  "mb-2 text-xs font-bold uppercase tracking-widest text-sky-300";
+
 const Footer = () => {
+  const external = ([label, href]: string[]) => (
+    <a
+      key={label}
+      href={href}
+      target={href.startsWith("mailto:") ? undefined : "_blank"}
+      rel="noreferrer"
+      className={linkClass}
+    >
+      {label}
+    </a>
+  );
+
   return (
-    <footer className="py-10 flex flex-col gap-8 items-center">
-      <div className="footer sm:footer-horizontal text-neutral-content flex justify-between">
-        <nav>
-          <h6 className="footer-title">Useful links</h6>
-          <a
-            className="link link-hover"
-            onClick={() => scrollToSection("home")}
-          >
-            Home
-          </a>
-          <a
-            className="link link-hover"
-            onClick={() => scrollToSection("about")}
-          >
-            About
-          </a>
-          <a
-            className="link link-hover"
-            onClick={() => scrollToSection("experience")}
-          >
-            Experience
-          </a>
-          <a
-            className="link link-hover"
-            onClick={() => scrollToSection("projects")}
-          >
-            Freetime projects
-          </a>
-          <a
-            className="link link-hover"
-            onClick={() => scrollToSection("explore")}
-          >
-            Explore
-          </a>
+    <footer className="flex flex-col gap-10 text-sm">
+      <div className="flex flex-col gap-8 sm:flex-row sm:justify-between">
+        <nav aria-label="Useful links" className="flex flex-col items-start">
+          <h3 className={titleClass}>Useful links</h3>
+          {SECTIONS.map(([label, id]) => (
+            <button
+              key={id}
+              type="button"
+              onClick={() => scrollToSection(id)}
+              className={linkClass}
+            >
+              {label}
+            </button>
+          ))}
         </nav>
-        <nav>
-          <h6 className="footer-title">Contact</h6>
-          <a
-            className="link link-hover"
-            href="mailto:mariomilosevic887@gmail.com"
-          >
-            Email me
-          </a>
-          <a
-            className="link link-hover"
-            href="https://www.linkedin.com/in/mario-milosevic/"
-            target="_blank"
-          >
-            Linkedin
-          </a>
-          <a
-            className="link link-hover"
-            href="https://github.com/MarioMilosevic"
-            target="_blank"
-          >
-            GitHub
-          </a>
-          <a className="link link-hover" href={resume} target="_blank">
-            Resume
-          </a>
+        <nav aria-label="Contact" className="flex flex-col items-start">
+          <h3 className={titleClass}>Contact</h3>
+          {CONTACT.map(external)}
         </nav>
-        <nav>
-          <h6 className="footer-title">Explore</h6>
-          <a
-            className="link link-hover"
-            href="https://game-verse-sigma.vercel.app/"
-            target="_blank"
-          >
-            GameVerse
-          </a>
-          <a
-            className="link link-hover"
-            href="https://x-shoppers-dream-e-commerce.vercel.app/"
-            target="_blank"
-          >
-            X-shoppers
-          </a>
-          <a
-            className="link link-hover"
+        <nav aria-label="Explore" className="flex flex-col items-start">
+          <h3 className={titleClass}>Explore</h3>
+          {EXPLORE.map(external)}
+          <button
+            type="button"
             onClick={() => scrollToSection("home")}
+            className={linkClass}
           >
             Back to top
-          </a>
+          </button>
         </nav>
       </div>
-      <p className="text-sm">
+      <p className="border-t border-white/10 pt-6 text-center text-slate-400">
         Copyright © {new Date().getFullYear()} - Designed and developed by me
       </p>
     </footer>

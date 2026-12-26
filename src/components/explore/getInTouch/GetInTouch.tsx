@@ -38,40 +38,57 @@ const GetInTouch = () => {
     }
   };
 
+  const field =
+    "w-full rounded-xl border border-slate-500 bg-slate-900 px-4 py-3 text-slate-50 focus:border-sky-300 focus:outline-none";
+
   return (
-    <form
-      className="flex flex-col"
-      id="footerForm"
-      ref={form}
-      onSubmit={onSubmit}
-    >
-      <div>
-        <input
-          className="input validator w-full"
-          type="email"
-          required
-          placeholder="Your Email"
-          id="email"
-          autoComplete="email"
-          name="email"
-        />
-        <div className="validator-hint">Enter valid email address</div>
+    <div className="flex flex-col gap-8 rounded-3xl border border-white/10 bg-[#172036] p-5 md:flex-row md:p-10">
+      <div className="md:w-2/5">
+        <h2 className="text-4xl font-extrabold text-slate-50">
+          Get in <span className="text-sky-300">touch</span>
+        </h2>
+        <p className="mt-4 leading-relaxed">
+          Have a question or want to work together? Send me a message.
+        </p>
       </div>
-      <textarea
-        id="content"
-        className="textarea w-full mt-2 mb-8"
-        placeholder="Your message..."
-        required
-        name="message"
-      ></textarea>
-      <button
-        className="btn btn-outline hover:border hover:border-slate-100"
-        type="submit"
-        value="Submit"
+
+      <form
+        id="footerForm"
+        ref={form}
+        onSubmit={onSubmit}
+        className="flex flex-1 flex-col gap-5"
       >
-        Send
-      </button>
-    </form>
+        <label className="flex flex-col gap-2 text-sm font-semibold">
+          Your email
+          <input
+            id="email"
+            name="email"
+            type="email"
+            required
+            autoComplete="email"
+            placeholder="you@example.com"
+            className={field}
+          />
+        </label>
+        <label className="flex flex-col gap-2 text-sm font-semibold">
+          Your message
+          <textarea
+            id="content"
+            name="message"
+            required
+            rows={5}
+            placeholder="Your message..."
+            className={field}
+          />
+        </label>
+        <button
+          type="submit"
+          className="cursor-pointer rounded-full bg-sky-300 py-3 font-semibold text-slate-900 hover:bg-sky-200"
+        >
+          Send message
+        </button>
+      </form>
+    </div>
   );
 };
 

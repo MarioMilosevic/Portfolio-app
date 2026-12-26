@@ -37,10 +37,9 @@ function App() {
       <Hero ref={heroRef} />
       <About ref={aboutRef} />
       <Experience ref={experienceRef} />
-      {/* <Experience ref={experienceRef} />
       <Projects ref={projectsRef} />
       <Recommendations ref={recommendationsRef} />
-      <Explore ref={exploreRef} /> */}
+      <Explore ref={exploreRef} /> 
     </>
   );
 }
