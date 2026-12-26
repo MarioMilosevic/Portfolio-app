@@ -1,7 +1,4 @@
 @import "tailwindcss";
-@plugin "daisyui" {
-  themes: light --default, dark --prefersdark, night;
-}
 
 .visible {
   opacity: 1;
@@ -11,4 +8,34 @@
 .invisible {
   opacity: 0;
   transform: translateY(5rem);
+}
+
+@keyframes fade-up {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+}
+@keyframes chevron {
+  from {
+    opacity: 0;
+    transform: translateY(0);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(6px);
+  }
+}
+.fade-up {
+  animation: fade-up 0.5s ease both;
+}
+.chevron {
+  animation: chevron 1.5s ease-in-out infinite both;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .fade-up,
+  .chevron {
+    animation: none;
+  }
 }
