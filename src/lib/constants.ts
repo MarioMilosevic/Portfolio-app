@@ -40,13 +40,6 @@ export const privateKey = import.meta.env.VITE_EMAILJS_PRIVATE_KEY;
 export const serviceId = import.meta.env.VITE_EMAILJS_SERVICE_ID;
 export const templateId = import.meta.env.VITE_EMAILJS_TEMPLATE_ID;
 
-export const DESCRIPTION_TEXTS = [
-  "I am a frontend developer from Montenegro currently living in Serbia who is passionate about creating user-friendly web experiences, skilled in React, Vue, Node, Next and TypeScript, and focusing on building responsive and modern web applications.",
-  " As a fully employed frontend developer at a company specializing in web applications, I am constantly advancing and refining my frontend expertise.",
-  "I have experience working with the Scrum methodology and am skilled in using Atlassian tools such as Jira and Sourcetree for agile project management.",
-  "Outside of work, I enjoy playing video games, watching TV shows, staying active through working out and cycling, and constantly striving for self-improvement. I truly believe that great things come only through discipline. ",
-];
-
 export const NAVIGATION_LINKS = [
   "Home",
   "About",

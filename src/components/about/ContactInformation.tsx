@@ -2,8 +2,8 @@ import marioImage from "/images/me/mario.webp";
 import Contact from "@/components/about/Contact";
 import {
   FaMapMarkerAlt,
-  // FaEnvelope,
-  // FaPhone,
+  FaEnvelope,
+  FaPhone,
   FaGithub,
   FaLinkedin,
 } from "react-icons/fa";
@@ -20,14 +20,14 @@ const ContactInformation = () => {
         <FaMapMarkerAlt />
         <p className="md:text-base text-sm">Serbia, Novi Sad</p>
       </Contact>
-      {/* <Contact path="mailto:mariomilosevic887@gmail.com" target={false}>
+      <Contact path="mailto:mariomilosevic887@gmail.com" target={false}>
         <FaEnvelope />
         <p className="md:text-base text-sm">mariomilosevic887@gmail.com</p>
       </Contact>
       <Contact path="tel:+381658887995" target={false}>
         <FaPhone />
         <p className="md:text-base text-sm">+381 65 888 799 5</p>
-      </Contact> */}
+      </Contact>
       <Contact path="https://github.com/MarioMilosevic">
         <FaGithub />
         <p className="md:text-base text-sm">@mariomilosevic</p>
