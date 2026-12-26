@@ -142,29 +142,55 @@ export const MY_SKILLS = [
 ];
 
 const sky = "border-sky-300/30 bg-sky-300/10 text-sky-300";
+const blue = "border-blue-300/30 bg-blue-300/10 text-blue-300";
+const cyan = "border-cyan-300/30 bg-cyan-300/10 text-cyan-300";
+const teal = "border-teal-300/30 bg-teal-300/10 text-teal-300";
 const emerald = "border-emerald-300/30 bg-emerald-300/10 text-emerald-300";
+const lime = "border-lime-300/30 bg-lime-300/10 text-lime-300";
+const yellow = "border-yellow-300/30 bg-yellow-300/10 text-yellow-300";
+const amber = "border-amber-300/30 bg-amber-300/10 text-amber-300";
+const orange = "border-orange-300/30 bg-orange-300/10 text-orange-300";
+const red = "border-red-300/30 bg-red-300/10 text-red-300";
+const rose = "border-rose-300/30 bg-rose-300/10 text-rose-300";
+const pink = "border-pink-300/30 bg-pink-300/10 text-pink-300";
+const purple = "border-purple-300/30 bg-purple-300/10 text-purple-300";
+const violet = "border-violet-300/30 bg-violet-300/10 text-violet-300";
+const indigo = "border-indigo-300/30 bg-indigo-300/10 text-indigo-300";
+const white = "border-slate-100/40 bg-slate-100/10 text-slate-100";
+const slate = "border-slate-300/30 bg-slate-300/10 text-slate-300";
 
 export const TECH_COLORS: Record<string, string> = {
-  TailwindCSS: "border-cyan-300/30 bg-cyan-300/10 text-cyan-300",
-  "Redux Toolkit": "border-purple-300/30 bg-purple-300/10 text-purple-300",
-  Express: "border-slate-300/30 bg-slate-300/10 text-slate-300",
-  PostgreSQL: "border-indigo-300/30 bg-indigo-300/10 text-indigo-300",
-  Firebase: "border-orange-300/30 bg-orange-300/10 text-orange-300",
+  HTML: orange,
+  HTML5: orange,
+  CSS: violet,
+  CSS3: violet,
+  Sass: rose,
+  TailwindCSS: cyan,
+  "Tailwind CSS": cyan,
+  JavaScript: yellow,
+  TypeScript: blue,
   React: sky,
   "React 19": sky,
-  TypeScript: "border-blue-300/30 bg-blue-300/10 text-blue-300",
-  JavaScript: "border-yellow-300/30 bg-yellow-300/10 text-yellow-300",
+  Vue: emerald,
   "Vue 2": emerald,
   "Vue 3": emerald,
-  Vue: emerald,
-  "Nuxt 2": "border-teal-300/30 bg-teal-300/10 text-teal-300",
-  "Node-js": "border-lime-300/30 bg-lime-300/10 text-lime-300",
-  "Next-js": "border-slate-100/40 bg-slate-100/10 text-slate-100",
-  Vitest: "border-amber-300/30 bg-amber-300/10 text-amber-300",
-  Storybook: "border-pink-300/30 bg-pink-300/10 text-pink-300",
-  Sass: "border-rose-300/30 bg-rose-300/10 text-rose-300",
-  HTML: "border-orange-300/30 bg-orange-300/10 text-orange-300",
-  CSS: "border-violet-300/30 bg-violet-300/10 text-violet-300",
+  Next: white,
+  "Next-js": white,
+  Nuxt: teal,
+  "Nuxt 2": teal,
+  Node: lime,
+  "Node-js": lime,
+  Express: slate,
+  Nest: red,
+  Redux: purple,
+  "Redux Toolkit": purple,
+  Supabase: emerald,
+  Firebase: orange,
+  PostgreSQL: indigo,
+  Git: orange,
+  Jira: blue,
+  Vitest: amber,
+  Storybook: pink,
 };
 
 export const DEFAULT_TECH_COLOR =
